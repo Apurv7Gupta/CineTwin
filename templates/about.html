@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About • CineTwin Recommender</title>
+    <link rel="icon" type="image/x-icon" href="/static/images/favicon.ico" />
+
+    <style>
+      :root {
+        --bg: #07060a;
+        --panel: #0f0b13;
+        --muted: #9aa0b4;
+        --accent: #ff3c66;
+        --accent-2: #fe0000;
+        --txt: #e6e7ee;
+        --card: #101014;
+        --radius: 12px;
+        font-family: Inter, system-ui, Segoe UI, Roboto, Helvetica, Arial;
+      }
+
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        background: linear-gradient(180deg, var(--bg), #050406);
+        color: var(--txt);
+      }
+
+      .site-wrap {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 18px;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #0f0f0f;
+        color: #fff;
+      }
+
+      /* Navbar */
+      .nav-wrap {
+        background: linear-gradient(
+          90deg,
+          rgb(255 60 102),
+          rgba(50, 143, 243, 0.67)
+        );
+        padding: 25px;
+        border-radius: 100px;
+        margin-bottom: 18px;
+      }
+
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .brand {
+        font-weight: 700;
+        font-size: 20px;
+        color: var(--txt);
+      }
+
+      .nav-links a {
+        color: var(--muted);
+        margin-left: 12px;
+        text-decoration: none;
+        font-weight: 600;
+        padding: 8px 12px;
+        border-radius: 8px;
+      }
+
+      .nav-links a:hover {
+        color: var(--txt);
+        background: rgba(123, 60, 255, 0.15);
+      }
+
+      /* Responsive Navbar */
+      @media (max-width: 600px) {
+        .nav-inner {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 10px;
+        }
+
+        .brand {
+          font-size: 18px;
+        }
+
+        .nav-links {
+          width: 100%;
+          display: flex;
+          justify-content: space-around;
+          padding-top: 5px;
+        }
+
+        .nav-links a {
+          margin-left: 0;
+          padding: 8px 10px;
+          font-size: 14px;
+        }
+      }
+
+      /* Content */
+      .about-container {
+        width: 90%;
+        max-width: 1100px;
+        margin: 40px auto;
+        background: #1a1a1a;
+        padding: 35px;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(255, 255, 255, 0.08);
+      }
+
+      h1 {
+        color: #d3b9ff;
+        margin-bottom: 15px;
+      }
+
+      p {
+        line-height: 1.7;
+        color: #e4e4e4;
+      }
+
+      .feature-title {
+        margin-top: 25px;
+        color: #3ad8ffc2;
+        font-size: 18px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="site-wrap">
+      <!-- Navbar -->
+      <header class="nav-wrap">
+        <div class="nav-inner">
+          <div class="brand">CineTwin</div>
+          <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- ABOUT CONTENT -->
+      <div class="about-container">
+        <h1>About This Poject</h1>
+
+        <p>
+          This Movie Recommendation System is built to provide users with quick,
+          clean, and personalized movie suggestions using Collaborative
+          Filtering System for personalized suggestions. It combines intelligent
+          backend processing with a smooth frontend UI to deliver an effortless
+          experience. The system retrieves movie information using IMDb IDs and
+          displays posters, ratings, and details using OMDb API.
+        </p>
+
+        <div class="feature-title">🔍 Smart Movie Search</div>
+        <p>
+          Type the name of any movie and get instant suggestions. The system
+          pulls real-time data including title, release year, and IMDb rating.
+          Even if posters are missing, the UI displays a themed message with a
+          fallback background.
+        </p>
+
+        <div class="feature-title">🎞️ Poster & Details Fetching</div>
+        <p>
+          Posters and movie information are fetched from the OMDb API. The
+          interface ensures clean layout spacing so every movie card looks
+          polished—whether the poster exists or not.
+        </p>
+
+        <div class="feature-title">
+          🎯 Collaborative Filtering Recommendation Engine
+        </div>
+        <p>
+          The recommendation algorithm finds movies similar to the one you
+          search for, based on metadata like genres, keywords, and popularity.
+          The results are displayed in a visually appealing grid layout.
+        </p>
+
+        <div class="feature-title">⚡ Fast Loading & Error Handling</div>
+        <p>
+          Smooth loading animations, meaningful fallback messages, and robust
+          API error handling ensure the system never breaks even if external
+          APIs fail.
+        </p>
+
+        <div class="feature-title">🛠️ Built for Learning & Real Usage</div>
+        <p>
+          This project is optimized for clarity of code, scalability, and
+          production-ready structure—ideal for portfolios, internships,
+          hackathons, or deployment.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
