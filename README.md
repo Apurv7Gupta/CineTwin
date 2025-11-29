@@ -53,11 +53,11 @@
 
 ## Screenshots
 
-![Homepage](static/screenshots/Screenshot 2025-11-29 234205.png)
+![Homepage](static/screenshots/Screenshot%202025-11-29%20234205.png)  
 _Homepage with search bar and movie suggestions_
 
-![Recommendations](static/screenshots/Screenshot 2025-11-29 234257.png)
+![Recommendations](static/screenshots/Screenshot%202025-11-29%20234257.png)  
 _Recommended movies grid_
 
-![About Page](static/screenshots/Screenshot 2025-11-29 234336.png)
-_About_
+![About Page](static/screenshots/Screenshot%202025-11-29%20234336.png)  
+_About page_
