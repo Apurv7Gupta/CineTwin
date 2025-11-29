@@ -251,6 +251,42 @@
         .movies-grid {
           grid-template-columns: repeat(1, 1fr);
         }
+
+        /* MOBILE FIXES — TITLE CENTER + NAV BELOW + BUTTON BELOW SEARCH */
+        /* CHANGED: full mobile layout */
+        @media (max-width: 600px) {
+          /* brand centered — already centered, but we lock it */
+          .brand {
+            text-align: center; /* CHANGED */
+            width: 100%; /* CHANGED */
+          }
+
+          /* nav links move BELOW brand automatically because flex is column,
+     but we make spacing cleaner */
+          .nav-inner {
+            gap: 6px; /* CHANGED */
+          }
+
+          .nav-links {
+            flex-direction: row; /* stays row */
+            flex-wrap: wrap; /* CHANGED: handles small phones */
+            justify-content: center; /* CHANGED */
+            width: 100%; /* CHANGED */
+          }
+
+          /* Search form stacks vertically */
+          .search-box form {
+            flex-direction: column; /* CHANGED */
+          }
+
+          .search-input {
+            width: 100%; /* CHANGED */
+          }
+
+          .search-btn {
+            width: 100%; /* CHANGED: button under input */
+          }
+        }
       }
     </style>
   </head>

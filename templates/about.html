@@ -48,37 +48,45 @@
           rgb(255 60 102),
           rgba(50, 143, 243, 0.67)
         );
-        padding: 25px;
+        padding: 35px; /* bigger box */
         border-radius: 100px;
         margin-bottom: 18px;
+        text-align: center; /* centers everything */
       }
 
       .nav-inner {
         display: flex;
+        flex-direction: column; /* stacked */
         align-items: center;
-        justify-content: space-between;
+        justify-content: center;
+        gap: 18px; /* more spacing */
       }
 
       .brand {
-        font-weight: 700;
-        font-size: 20px;
+        font-weight: 900;
         color: var(--txt);
+        font-size: 48px; /* bigger title */
+        text-align: center;
+      }
+      .nav-links {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
       }
 
       .nav-links a {
-        color: var(--muted);
-        margin-left: 12px;
+        color: var(--txt);
         text-decoration: none;
-        font-weight: 600;
-        padding: 8px 12px;
-        border-radius: 8px;
+        padding: 8px 14px; /* smaller */
+        border-radius: 10px;
+        font-size: 15px; /* was 20px */
+        font-weight: 600; /* was 700 */
+        background: rgba(255, 255, 255, 0.09);
       }
 
       .nav-links a:hover {
-        color: var(--txt);
-        background: rgba(123, 60, 255, 0.15);
+        background: rgba(255, 255, 255, 0.18);
       }
-
       /* Responsive Navbar */
       @media (max-width: 600px) {
         .nav-inner {
@@ -87,15 +95,15 @@
           gap: 10px;
         }
 
-        .brand {
-          font-size: 18px;
-        }
-
         .nav-links {
           width: 100%;
           display: flex;
           justify-content: space-around;
-          padding-top: 5px;
+        }
+
+        .brand {
+          font-size: 45px;
+          align-self: center;
         }
 
         .nav-links a {
@@ -107,7 +115,7 @@
 
       /* Content */
       .about-container {
-        width: 90%;
+        width: auto;
         max-width: 1100px;
         margin: 40px auto;
         background: #1a1a1a;
